@@ -1,0 +1,227 @@
+<!DOCTYPE html
+    PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no">
+    <title>Transaction History | SitesGPT Mail</title>
+    <!-- CSS -->
+    <link rel="icon" type="image/png" href="images/fevicon.svg">
+    <link href="https://site-assets.fontawesome.com/releases/v6.5.2/css/all.css" rel="stylesheet">
+    <link href="fonts/stylesheet.css" rel="stylesheet" type="text/css" />
+    <link href="css/animation.css" rel="stylesheet" type="text/css">
+    <link href="css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+    <link href="css/custom.css" rel="stylesheet" type="text/css" />
+    <link href="css/style.css" rel="stylesheet" type="text/css" />
+    <link href="css/responsive.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.css" />
+    <!-- CSS -->
+</head>
+
+<body>
+    <header class="header-wrap">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="header-in">
+                        <div class="header-logo"><img src="images/header-logo.svg" alt=""></div>
+                        <div class="header-hamburger">
+                            <button type="button"><i class="fa-solid fa-bars"></i></button>
+                        </div>
+                        <a href="javascript:void(0);" class="header-user">
+                            <img src="images/user.svg" alt="">
+                            <p>Johan</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="main-wrap p-4">
+        <div class="page-wrap">
+            <section class="side-nav">
+                <div class="nav-logo">
+                    <img src="../user/images/fevicon.svg" alt="">
+                </div>
+                <nav class="nav-list">
+                    <!-- ITEM -->
+                    <div class="nav-item-wrap">
+                        <div class="nav-item">
+                            <a href="buy-emails.html">
+                                <div class="nav-icon"><img src="../user/images/side-nav/buy-email.svg" alt=""></div> Buy
+                                Emails
+                            </a>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+                        <div class="nav-item-dropdown">
+                            <a href="emails-management.html">
+                                <div class="nav-icon"><img src="../user/images/side-nav/emails-management.svg" alt="">
+                                </div> Emails
+                                Management
+                            </a>
+                        </div>
+                    </div>
+                    <!-- ITEM -->
+                    <!-- ITEM -->
+                    <div class="nav-item-wrap">
+                        <div class="nav-item">
+                            <a href="seo-optimization.html">
+                                <div class="nav-icon"><img src="../user/images/side-nav/seo-optimization.svg" alt="">
+                                </div> SEO
+                                Optimization
+                            </a>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+                        <div class="nav-item-dropdown">
+                            <a href="subscriptions.html">
+                                <div class="nav-icon"><img src="../user/images/side-nav/subscriptions.svg" alt=""></div>
+                                Subscriptions
+                            </a>
+                        </div>
+                    </div>
+                    <!-- ITEM -->
+                    <!-- ITEM -->
+                    <div class="nav-item active">
+                        <a href="transaction.html">
+                            <div class="nav-icon"><img src="../user/images/side-nav/transaction.svg" alt=""></div>
+                            Transaction History
+                        </a>
+                    </div>
+                    <!-- ITEM -->
+                    <!-- ITEM -->
+                    <div class="nav-item">
+                        <a href="javascript:void(0);" data-bs-target="#logout-popup" data-bs-toggle="modal">
+                            <div class="nav-icon"><img src="../user/images/side-nav/logout.svg" alt=""></div> Logout
+                        </a>
+                    </div>
+                    <!-- ITEM -->
+                </nav>
+            </section>
+            <section class="right-panel p-3">
+                <div class="right-panel-top">
+                    <form action="">
+                        <input type="text" placeholder="Search" class="right-panel-top-search">
+                        <input type="text" readonly name="datefilter" class="right-panel-top-daterange"
+                            placeholder="Date range" />
+                        <button type="button"><img src="../user/images/export-csv.svg" alt="">Export CSV</button>
+                    </form>
+                </div>
+                <!-- TRANSACTION-PAGE -->
+                <div class="transaction-wrap">
+                    <div class="table-responsive">
+                        <table>
+                            <tr>
+                                <th>S.No.</th>
+                                <th>Date</th>
+                                <th>Time</th>
+                                <th>Domain</th>
+                                <th>Transaction Type</th>
+                                <th>Amount</th>
+                            </tr>
+                            <tr>
+                                <td>1</td>
+                                <td>May 31, 2015</td>
+                                <td>7:30 am</td>
+                                <td>Zoho.com</td>
+                                <td>Bought Email</td>
+                                <td>$3</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>March 6, 2018</td>
+                                <td>6:45 am</td>
+                                <td>Gmail.com</td>
+                                <td>Subscription</td>
+                                <td>$3</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>May 29, 2017</td>
+                                <td>8:20 am</td>
+                                <td>Microsoft365.com</td>
+                                <td>Bought Email</td>
+                                <td>$3</td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>August 7, 2017</td>
+                                <td>5:40 am</td>
+                                <td>Zoho.com</td>
+                                <td>Subscription</td>
+                                <td>$30</td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td>April 28, 2016</td>
+                                <td>5:45 am</td>
+                                <td>Microsoft365.com</td>
+                                <td>Subscription</td>
+                                <td>$3</td>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td>October 30, 2017</td>
+                                <td>7:30 am</td>
+                                <td>Gmail.com</td>
+                                <td>Bought Email</td>
+                                <td>$3</td>
+                            </tr>
+                            <tr>
+                                <td>7</td>
+                                <td>December 19, 2013</td>
+                                <td>6:45 am</td>
+                                <td>Microsoft365.com</td>
+                                <td>Subscription</td>
+                                <td>$5</td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+                <div class="right-panel-pagination">
+                    <ul>
+                        <li><a href="#"><i class="far fa-chevron-left"></i></a></li>
+                        <li><a href="#" class="active">1</a></li>
+                        <li><a href="#">2</a></li>
+                        <li><a href="#">3</a></li>
+                        <li><a href="#"><i class="far fa-chevron-right"></i></a></li>
+                    </ul>
+                </div>
+                <!-- TRANSACTION-PAGE -->
+            </section>
+        </div>
+    </main>
+
+    <!-- LOGOUT-POPUP -->
+    <div class="modal fade custom-popup" id="logout-popup" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close"><span
+                        aria-hidden="true">×</span></button>
+                <div class="modal-body">
+                    <img src="images/modal/logout.svg" alt="">
+                    <h1>Logout</h1>
+                    <p>Are you sure you want to logout?</p>
+                    <div class="button-wrap gap-4 d-flex">
+                        <a href="user-sign-in.html" class="bottom-btn">Logout</a>
+                        <a href="javascript:void(0);" class="bottom-btn bg-black" data-bs-dismiss="modal"
+                            class="bottom-btn">Cancel</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- LOGOUT-POPUP -->
+
+    <!-- JS -->
+    <script src="js/jquery.js" type="text/javascript"></script>
+    <script src="js/bootstrap.bundle.min.js" type="text/javascript"></script>
+    <script src="js/custom.js" type="text/javascript"></script>
+    <script src="js/animation.js" type="text/javascript"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/momentjs/latest/moment.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.min.js"></script>
+    <!-- JS -->
+</body>
+
+</html>

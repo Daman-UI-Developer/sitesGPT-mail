@@ -1,0 +1,4139 @@
+@media only screen and (min-width:1280px) and (max-width:1300px) {
+
+    /* BUY-EMAILS */
+    .create-emails-in {
+        width: 93.3%;
+    }
+
+    /* BUY-EMAILS */
+
+    .custom-popup .modal-dialog {
+        max-width: 30% !important;
+    }
+
+    /* PAYMENT-POPUP */
+
+    .payment-modal {
+        width: 100%;
+    }
+
+    .payment-option-code .verification-code {
+        flex-wrap: wrap;
+    }
+
+    .payment-option-code .verification-code input.verification-code-in.inputs {
+        height: 32px;
+        width: 32px;
+    }
+
+    #payment-popup .modal-dialog {
+        margin: 1rem auto;
+    }
+
+
+    /* PAYMENT-POPUP */
+}
+
+@media only screen and (min-width:1000px) and (max-width:1279px) {
+
+    /* SIGN-IN-UP-FLOW */
+    .ripple-effect {
+        height: 500px;
+        width: 500px;
+    }
+
+    .ripple-effect img {
+        width: 200px;
+    }
+
+    .signin-flow-in {
+        padding: 2rem 1rem !important;
+    }
+
+    .signin-flow-in-top-icon {
+        width: 90px;
+        height: 90px;
+    }
+
+    .signin-flow-in form .field-in {
+        height: 40px;
+    }
+
+    .signin-flow-in h1 {
+        font-size: 24px;
+    }
+
+    .remember-forgot {
+        flex-wrap: wrap;
+    }
+
+    .remember-forgot label {
+        font-size: 15px;
+    }
+
+    .remember-forgot label input[type="checkbox"] {
+        width: 14px;
+        height: 14px;
+    }
+
+    .remember-forgot .forgot-link {
+        font-size: 15px;
+    }
+
+    .signin-flow {
+        padding: 0.6rem 3rem;
+        font-size: 15px;
+    }
+
+    .signin-flow-in p {
+        font-size: 15px;
+    }
+
+    .password-eye {
+        width: 15px;
+        height: 15px;
+    }
+
+    .signin-flow-in h2 {
+        font-size: 15px;
+        line-height: normal;
+    }
+
+    .signin-flow-in h2 br {
+        display: none;
+    }
+
+    .verification-code {
+        gap: 15px;
+    }
+
+    .verification-code-in {
+        height: 45px;
+        width: 45px;
+        font-size: 15px;
+    }
+
+    .agree-checkbox {
+        width: 100%;
+        font-size: 15px;
+    }
+
+    .agree-checkbox a br {
+        display: none;
+    }
+
+    #congratulations-popup.custom-popup .modal-body h1 {
+        font-size: 28px;
+    }
+
+    #congratulations-popup.custom-popup .modal-body img {
+        width: 90px;
+        height: 90px;
+    }
+
+    #congratulations-popup.custom-popup .modal-body p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    .custom-popup .modal-body .bottom-btn {
+        padding: 0.5rem 2rem;
+        font-size: 15px;
+    }
+
+    #congratulations-popup.custom-popup .modal-body {
+        padding: 2rem 1rem 2rem 1rem;
+    }
+
+    .agree-checkbox input[type="checkbox"] {
+        top: 2px;
+    }
+
+    .custom-popup .modal-dialog {
+        max-width: 36% !important;
+    }
+
+    #congratulations-popup.custom-popup .modal-dialog {
+        max-width: 35% !important;
+    }
+
+    .signin-flow-in form .field-in input[type="text"],
+    .signin-flow-in form .field-in input[type="password"] {
+        padding-right: 4.5rem !important;
+    }
+
+    /* SIGN-IN-UP-FLOW */
+
+    /* GLOBEL-PAGES-CSS */
+
+    .header-logo {
+        width: 160px;
+    }
+
+    .header-user {
+        border: 1px solid var(--bs-white);
+    }
+
+    .header-hamburger {
+        margin-right: auto;
+        margin-left: 20px;
+    }
+
+    .header-hamburger button {
+        font-size: 25px;
+    }
+
+    .header-user p {
+        font-size: 14px;
+    }
+
+    .main-wrap {
+        width: 100%;
+        height: auto;
+        padding: 1rem !important;
+    }
+
+    section.side-nav {
+        width: 30%;
+    }
+
+    section.side-nav.active {
+        display: none;
+    }
+
+    section.right-panel.active {
+        width: 100%;
+    }
+
+    section.right-panel {
+        width: 70%;
+    }
+
+    .nav-logo {
+        width: 80px;
+    }
+
+    nav.nav-list .nav-item {
+        font-size: 14px;
+    }
+
+    .nav-icon {
+        width: 25px;
+        height: 25px;
+    }
+
+    nav.nav-list .nav-item a {
+        padding: 0.5rem;
+    }
+
+    nav.nav-list .nav-item i {
+        font-size: 13px;
+    }
+
+    .nav-item-dropdown {
+        font-size: 14px;
+    }
+
+    #logout-popup.custom-popup .modal-body img {
+        width: 70px;
+        height: 70px;
+    }
+
+    #logout-popup.custom-popup .modal-body h1 {
+        font-size: 24px;
+    }
+
+    #logout-popup.custom-popup .modal-body p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    /* GLOBEL-PAGES-CSS */
+
+    /* USER-WELCOME */
+
+    .user-welcome-wrap h1 {
+        font-size: 28px;
+        margin: 0px 0 20px 0;
+    }
+
+    .user-welcome-wrap h2 {
+        font-size: 15px;
+        margin: 0px 0 20px 0;
+        line-height: 25px;
+    }
+
+    .user-welcome-wrap h3 {
+        font-size: 20px;
+        margin-top: 0;
+    }
+
+    .user-welcome-wrap .col-md-6 {
+        margin-bottom: 20px;
+    }
+
+    .user-welcome-wrap .col-md-6 .user-welcome-in {
+        margin-bottom: 0px;
+    }
+
+    .user-welcome-in img {
+        height: 100px;
+    }
+
+    .user-welcome-in h4 {
+        font-size: 17px;
+        margin-bottom: 10px;
+    }
+
+    .user-welcome-in p {
+        font-size: 14px;
+    }
+    a.user-welcome-btn {
+        margin: 10px 0 0px 0;
+    }
+
+    /* USER-WELCOME */
+
+    /* BUY-EMAILS */
+
+    .dom-authe-wrap h1 {
+        font-size: 27px;
+    }
+
+    .dom-authe-wrap form {
+        width: 90%;
+    }
+
+    .dom-authe-top {
+        width: 93.2%;
+    }
+
+    .create-emails-wrap {
+        gap: 15px 10px;
+    }
+
+    .create-emails-in {
+        width: 93.2%;
+    }
+
+    .create-emails-in p {
+        font-size: 13px;
+        padding: 0px 8px;
+    }
+
+    .create-emails-in input[type="text"],
+    .create-emails-in input[type="password"] {
+        padding-right: 120px;
+    }
+
+    section.right-panel.active .dom-authe-top {
+        width: 95.4%;
+    }
+
+    section.right-panel.active .create-emails-in {
+        width: 95.4%;
+    }
+
+
+    /* BUY-EMAILS */
+
+    /* TRANSACTION-HISTORY */
+
+    .right-panel-pagination ul li a {
+        font-size: 14px;
+        font-weight: 500;
+        width: 30px;
+        height: 30px;
+    }
+
+    .transaction-wrap table tr th,
+    .transaction-wrap table tr td {
+        font-size: 14px;
+        padding: 0.5rem 0.8rem;
+    }
+
+    .right-panel-pagination {
+        padding: 20px 0 10px 0;
+    }
+
+    /* TRANSACTION-HISTORY */
+
+    /* SEO-OPTIMIZATION */
+
+    .seo-optimization-top h1 {
+        font-size: 24px;
+        line-height: normal;
+    }
+
+    .seo-optimization-top p {
+        font-size: 16px;
+    }
+
+    /* COMMAND-CENTER-PAGE */
+
+    section.right-panel.active .seo-optimization-wrap .row .col-md-6 .command-center-in h2 {
+        font-size: 18px;
+    }
+
+    section.right-panel.active .seo-optimization-wrap .row .col-md-6 .command-center-in p {
+        font-size: 16px;
+    }
+
+    .command-center-image {
+        width: 40%;
+    }
+
+    .command-center-in h2 {
+        font-size: 15px;
+        margin-bottom: 5px;
+    }
+
+    .command-center-in p {
+        font-size: 13px;
+    }
+
+    /* COMMAND-CENTER-PAGE */
+
+    /* SEO-OPTIMIZATION */
+
+    /* EMAILS-MANAGEMENT-PAGE */
+
+    .custom-popup .modal-body img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .custom-popup .modal-body h1 {
+        font-size: 24px;
+        margin-bottom: 10px;
+    }
+
+    .custom-popup .modal-body p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    /* EMAILS-MANAGEMENT-PAGE */
+
+    /* PAYMENT-POPUP */
+
+    .payment-modal {
+        width: 100%;
+    }
+
+    .payment-option-code .verification-code {
+        flex-wrap: wrap;
+    }
+
+    .payment-option-code .verification-code input.verification-code-in.inputs {
+        height: 32px;
+        width: 32px;
+    }
+
+
+    #payment-popup .modal-dialog {
+        margin: 1rem auto;
+    }
+
+    /* PAYMENT-POPUP */
+
+    /* SEO-SUBSCRIPTION-PLANS */
+
+    .subscription-time label {
+        font-size: 16px;
+    }
+
+    .subscription-in {
+        width: 100%;
+        gap: 25px;
+    }
+
+    .subscription-item {
+        width: 47%;
+        padding: 1rem;
+    }
+
+    .subscription-item h3 {
+        font-size: 22px;
+        line-height: 30px;
+    }
+
+    .subscription-item h4 {
+        font-size: 20px;
+    }
+
+    .subscription-item p {
+        font-size: 15px;
+    }
+
+    /* SEO-SUBSCRIPTION-PLANS */
+}
+
+@media only screen and (min-width:912px) and (max-width:999px) {
+
+    /* SIGN-IN-UP-FLOW */
+    .ripple-effect {
+        height: 380px;
+        width: 380px;
+    }
+
+    .ripple-effect img {
+        width: 200px;
+    }
+
+    .signin-flow-in {
+        padding: 2rem 1rem !important;
+    }
+
+    .signin-flow-in-top-icon {
+        width: 90px;
+        height: 90px;
+    }
+
+    .signin-flow-in form .field-in {
+        height: 40px;
+    }
+
+    .signin-flow-in h1 {
+        font-size: 24px;
+    }
+
+    .remember-forgot {
+        flex-wrap: wrap;
+    }
+
+    .remember-forgot label {
+        font-size: 15px;
+    }
+
+    .remember-forgot label input[type="checkbox"] {
+        width: 14px;
+        height: 14px;
+    }
+
+    .remember-forgot .forgot-link {
+        font-size: 15px;
+    }
+
+    .signin-flow {
+        padding: 0.6rem 3rem;
+        font-size: 15px;
+    }
+
+    .signin-flow-in p {
+        font-size: 15px;
+    }
+
+    .password-eye {
+        width: 15px;
+        height: 15px;
+    }
+
+    .signin-flow-in h2 {
+        font-size: 15px;
+        line-height: normal;
+    }
+
+    .signin-flow-in h2 br {
+        display: none;
+    }
+
+    .verification-code {
+        gap: 15px;
+    }
+
+    .verification-code-in {
+        height: 45px;
+        width: 45px;
+        font-size: 15px;
+    }
+
+    .agree-checkbox {
+        width: 100%;
+        font-size: 15px;
+    }
+
+    .agree-checkbox a br {
+        display: none;
+    }
+
+    #congratulations-popup.custom-popup .modal-body h1 {
+        font-size: 28px;
+    }
+
+    #congratulations-popup.custom-popup .modal-body img {
+        width: 90px;
+        height: 90px;
+    }
+
+    #congratulations-popup.custom-popup .modal-body p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    .custom-popup .modal-body .bottom-btn {
+        padding: 0.5rem 2rem;
+        font-size: 15px;
+    }
+
+    #congratulations-popup.custom-popup .modal-body {
+        padding: 2rem 1rem 2rem 1rem;
+    }
+
+    .agree-checkbox input[type="checkbox"] {
+        top: 2px;
+    }
+
+    .custom-popup .modal-dialog {
+        max-width: 40% !important;
+    }
+
+    #congratulations-popup.custom-popup .modal-dialog {
+        max-width: 45% !important;
+    }
+
+    /* SIGN-IN-UP-FLOW */
+
+    /* GLOBEL-PAGES-CSS */
+
+    .header-logo {
+        width: 160px;
+    }
+
+    .header-user {
+        border: 1px solid var(--bs-white);
+    }
+
+    .header-hamburger {
+        margin-right: auto;
+        margin-left: 20px;
+    }
+
+    .header-hamburger button {
+        font-size: 25px;
+    }
+
+    .header-user p {
+        font-size: 14px;
+    }
+
+    .main-wrap {
+        width: 100%;
+        height: auto;
+        padding: 1rem !important;
+    }
+
+    section.side-nav {
+        width: 40%;
+    }
+
+    section.side-nav.active {
+        display: none;
+    }
+
+    section.right-panel.active {
+        width: 100%;
+    }
+
+    section.right-panel {
+        width: 60%;
+    }
+
+    .nav-logo {
+        width: 80px;
+    }
+
+    nav.nav-list .nav-item {
+        font-size: 14px;
+    }
+
+    .nav-icon {
+        width: 25px;
+        height: 25px;
+    }
+
+    nav.nav-list .nav-item a {
+        padding: 0.5rem;
+    }
+
+    nav.nav-list .nav-item i {
+        font-size: 13px;
+    }
+
+    .nav-item-dropdown {
+        font-size: 14px;
+    }
+
+    #logout-popup.custom-popup .modal-body img {
+        width: 70px;
+        height: 70px;
+    }
+
+    #logout-popup.custom-popup .modal-body h1 {
+        font-size: 24px;
+    }
+
+    #logout-popup.custom-popup .modal-body p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    /* GLOBEL-PAGES-CSS */
+
+    /* USER-WELCOME */
+
+    .user-welcome-wrap h1 {
+        font-size: 28px;
+        margin: 0px 0 20px 0;
+    }
+
+    .user-welcome-wrap h2 {
+        font-size: 15px;
+        margin: 0px 0 20px 0;
+        line-height: 25px;
+    }
+
+    .user-welcome-wrap h3 {
+        font-size: 20px;
+        margin-top: 0;
+    }
+
+    .user-welcome-wrap .col-md-6 {
+        margin-bottom: 20px;
+    }
+
+    .user-welcome-wrap .col-md-6 .user-welcome-in {
+        margin-bottom: 0px;
+    }
+
+    .user-welcome-in img {
+        height: 100px;
+    }
+
+    .user-welcome-in h4 {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+    a.user-welcome-btn {
+        margin: 10px 0 0px 0;
+    }
+
+    /* USER-WELCOME */
+
+    /* BUY-EMAILS */
+
+    .dom-authe-wrap h1 {
+        font-size: 27px;
+    }
+
+    .dom-authe-wrap form {
+        width: 90%;
+    }
+
+    .dom-authe-top {
+        width: 89.6%;
+    }
+
+    .create-emails-wrap {
+        gap: 15px 10px;
+    }
+
+    .create-emails-in {
+        width: 89.6%;
+    }
+
+    .create-emails-in p {
+        font-size: 13px;
+        padding: 0px 8px;
+    }
+
+    .create-emails-in input[type="text"],
+    .create-emails-in input[type="password"] {
+        padding-right: 120px;
+    }
+
+    section.right-panel.active .dom-authe-top {
+        width: 93.9%;
+    }
+
+    section.right-panel.active .create-emails-in {
+        width: 93.9%;
+    }
+
+
+    /* BUY-EMAILS */
+
+    /* TRANSACTION-HISTORY */
+
+    .right-panel-top form {
+        height: auto;
+        align-items: flex-start;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .right-panel-top form input,
+    .right-panel-top form button {
+        height: 40px !important;
+        margin-left: 0;
+    }
+
+    .right-panel-top form input.right-panel-top-search {
+        width: 100%;
+    }
+
+    .right-panel-top form button {
+        width: auto;
+        text-align: left;
+        margin-left: 0;
+    }
+
+    .right-panel-pagination ul li a {
+        font-size: 14px;
+        font-weight: 500;
+        width: 30px;
+        height: 30px;
+    }
+
+    .transaction-wrap table tr th,
+    .transaction-wrap table tr td {
+        font-size: 14px;
+        padding: 0.5rem 0.8rem;
+    }
+
+    section.right-panel.active .right-panel-top form {
+        flex-direction: unset;
+    }
+
+    section.right-panel.active .right-panel-top form input.right-panel-top-search {
+        width: 40%;
+    }
+
+    section.right-panel.active .right-panel-top form input.right-panel-top-daterange {
+        width: 130px;
+    }
+
+    section.right-panel.active .right-panel-top form button {
+        width: auto;
+    }
+
+    .right-panel-pagination {
+        padding: 20px 0 10px 0;
+    }
+
+    /* TRANSACTION-HISTORY */
+
+    /* SEO-OPTIMIZATION */
+
+    .seo-optimization-top h1 {
+        font-size: 24px;
+        line-height: normal;
+    }
+
+    .seo-optimization-top p {
+        font-size: 16px;
+    }
+
+    /* COMMAND-CENTER-PAGE */
+
+    section.right-panel .seo-optimization-wrap .row .col-md-6 {
+        width: 100%;
+    }
+
+    section.right-panel.active .seo-optimization-wrap .row .col-md-6 {
+        width: 50%;
+    }
+
+    section.right-panel.active .seo-optimization-wrap .row .col-md-6 .command-center-in {
+        flex-direction: unset;
+        text-align: left;
+    }
+
+    section.right-panel.active .seo-optimization-wrap .row .col-md-6 .command-center-in h2 {
+        font-size: 16px;
+    }
+
+    section.right-panel.active .seo-optimization-wrap .row .col-md-6 .command-center-in p {
+        font-size: 13px;
+    }
+
+    .command-center-image {
+        width: 40%;
+    }
+
+    .command-center-in h2 {
+        font-size: 18px;
+    }
+
+    .command-center-in p {
+        font-size: 16px;
+    }
+
+    /* COMMAND-CENTER-PAGE */
+
+    /* SEO-OPTIMIZATION */
+
+    /* EMAILS-MANAGEMENT-PAGE */
+
+    .custom-popup .modal-body img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .custom-popup .modal-body h1 {
+        font-size: 24px;
+        margin-bottom: 10px;
+    }
+
+    .custom-popup .modal-body p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    /* EMAILS-MANAGEMENT-PAGE */
+
+    /* SEO-GROWTH-PAGE */
+    .seo-growth-wrap {
+        justify-content: space-evenly;
+        gap: 10px;
+    }
+
+    .seo-growth-in {
+        width: 90%;
+    }
+
+    .seo-growth-wrap h2 {
+        font-size: 14px;
+    }
+
+    .seo-growth-in-top {
+        width: 90%;
+        margin: auto;
+    }
+
+    .seo-growth-in-top h3 {
+        font-size: 14px;
+    }
+
+    .seo-growth-in-mid {
+        margin: 20px 0;
+    }
+
+    .frequency-in button {
+        font-size: 14px;
+        padding: 0.4rem 0.5rem;
+    }
+
+    .seo-growth-in-bottom {
+        gap: 10px;
+    }
+
+    .seo-growth-in-bottom h4 {
+        font-size: 14px;
+        text-align: center;
+    }
+
+    /* SEO-GROWTH-PAGE */
+
+    /* PAYMENT-POPUP */
+
+    .payment-modal {
+        width: 100%;
+    }
+
+    .payment-option-code .verification-code {
+        flex-wrap: wrap;
+    }
+
+    .payment-option-code .verification-code input.verification-code-in.inputs {
+        height: 32px;
+        width: 32px;
+    }
+
+    /* PAYMENT-POPUP */
+
+    /* SEO-GENERATE-REPORT */
+
+    .dom-authe-wrap.generate-report-wrap .generate-report-options {
+        flex-wrap: wrap;
+    }
+
+    .dom-authe-wrap.generate-report-wrap .generate-report-options label {
+        width: 30%;
+        padding: 0.6rem 0rem;
+    }
+
+    .dom-authe-wrap.generate-report-wrap .dom-authe-top.generate-report-in input[type="text"] {
+        width: 100%;
+    }
+
+    .dom-authe-wrap.generate-report-wrap .dom-authe-top span.info-text {
+        width: 180px;
+    }
+
+    /* SEO-GENERATE-REPORT */
+
+    /* PAYMENT-POPUP */
+
+    #payment-popup .modal-dialog {
+        margin: 1rem auto;
+    }
+
+    /* PAYMENT-POPUP */
+
+    /* SEO-SUBSCRIPTION-PLANS */
+
+    .subscription-time label {
+        font-size: 15px;
+        padding: 0.6rem 3rem;
+    }
+
+    .subscription-in {
+        width: 80%;
+    }
+
+    .subscription-item {
+        width: 100%;
+        padding: 1rem;
+    }
+
+    .subscription-item h3 {
+        font-size: 22px;
+        line-height: 30px;
+    }
+
+    .subscription-item h4 {
+        font-size: 20px;
+    }
+
+    .subscription-item p {
+        font-size: 15px;
+    }
+
+    section.right-panel.active .subscription-in {
+        width: 95%;
+    }
+
+    section.right-panel.active .subscription-item {
+        width: 45%;
+    }
+
+    /* SEO-SUBSCRIPTION-PLANS */
+
+}
+
+@media only screen and (min-width:800px) and (max-width:911px) {
+
+    /* SIGN-IN-UP-FLOW */
+    .ripple-effect {
+        height: 380px;
+        width: 380px;
+    }
+
+    .ripple-effect img {
+        width: 200px;
+    }
+
+    .signin-flow-in {
+        padding: 2rem 1rem !important;
+    }
+
+    .signin-flow-in-top-icon {
+        width: 90px;
+        height: 90px;
+    }
+
+    .signin-flow-in form .field-in {
+        height: 40px;
+    }
+
+    .signin-flow-in h1 {
+        font-size: 24px;
+    }
+
+    .remember-forgot {
+        flex-wrap: wrap;
+    }
+
+    .remember-forgot label {
+        font-size: 15px;
+    }
+
+    .remember-forgot label input[type="checkbox"] {
+        width: 14px;
+        height: 14px;
+    }
+
+    .remember-forgot .forgot-link {
+        font-size: 15px;
+    }
+
+    .signin-flow {
+        padding: 0.6rem 3rem;
+        font-size: 15px;
+    }
+
+    .signin-flow-in p {
+        font-size: 15px;
+    }
+
+    .password-eye {
+        width: 15px;
+        height: 15px;
+    }
+
+    .signin-flow-in h2 {
+        font-size: 15px;
+        line-height: normal;
+    }
+
+    .signin-flow-in h2 br {
+        display: none;
+    }
+
+    .verification-code {
+        gap: 15px;
+    }
+
+    .verification-code-in {
+        height: 45px;
+        width: 45px;
+        font-size: 15px;
+    }
+
+    .agree-checkbox {
+        width: 100%;
+        font-size: 15px;
+    }
+
+    .agree-checkbox a br {
+        display: none;
+    }
+
+    #congratulations-popup.custom-popup .modal-body h1 {
+        font-size: 28px;
+    }
+
+    #congratulations-popup.custom-popup .modal-body img {
+        width: 90px;
+        height: 90px;
+    }
+
+    #congratulations-popup.custom-popup .modal-body p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    .custom-popup .modal-body .bottom-btn {
+        padding: 0.5rem 2rem;
+        font-size: 15px;
+    }
+
+    #congratulations-popup.custom-popup .modal-body {
+        padding: 2rem 1rem 2rem 1rem;
+    }
+
+    .agree-checkbox input[type="checkbox"] {
+        top: 2px;
+    }
+
+    .custom-popup .modal-dialog {
+        max-width: 50% !important;
+    }
+
+    #congratulations-popup.custom-popup .modal-dialog {
+        max-width: 45% !important;
+    }
+
+    /* SIGN-IN-UP-FLOW */
+
+    /* GLOBEL-PAGES-CSS */
+
+    .header-logo {
+        width: 160px;
+    }
+
+    .header-user {
+        border: 1px solid var(--bs-white);
+    }
+
+    .header-hamburger {
+        margin-right: auto;
+        margin-left: 20px;
+    }
+
+    .header-hamburger button {
+        font-size: 25px;
+    }
+
+    .header-user p {
+        font-size: 14px;
+    }
+
+    .main-wrap {
+        width: 100%;
+        height: auto;
+        padding: 1rem !important;
+    }
+
+    section.side-nav {
+        width: 40%;
+    }
+
+    section.side-nav.active {
+        display: none;
+    }
+
+    section.right-panel.active {
+        width: 100%;
+    }
+
+    section.right-panel {
+        width: 60%;
+    }
+
+    .nav-logo {
+        width: 80px;
+    }
+
+    nav.nav-list .nav-item {
+        font-size: 14px;
+    }
+
+    .nav-icon {
+        width: 25px;
+        height: 25px;
+    }
+
+    nav.nav-list .nav-item a {
+        padding: 0.5rem;
+    }
+
+    nav.nav-list .nav-item i {
+        font-size: 13px;
+    }
+
+    .nav-item-dropdown {
+        font-size: 14px;
+    }
+
+    #logout-popup.custom-popup .modal-body img {
+        width: 70px;
+        height: 70px;
+    }
+
+    #logout-popup.custom-popup .modal-body h1 {
+        font-size: 24px;
+    }
+
+    #logout-popup.custom-popup .modal-body p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    /* GLOBEL-PAGES-CSS */
+
+    /* USER-WELCOME */
+
+    .user-welcome-wrap h1 {
+        font-size: 28px;
+        margin: 0px 0 20px 0;
+    }
+
+    .user-welcome-wrap h2 {
+        font-size: 15px;
+        margin: 0px 0 20px 0;
+        line-height: 25px;
+    }
+
+    .user-welcome-wrap h3 {
+        font-size: 20px;
+        margin-top: 0;
+    }
+
+    .user-welcome-wrap .col-md-6 {
+        margin-bottom: 20px;
+    }
+
+    .user-welcome-wrap .col-md-6 .user-welcome-in {
+        margin-bottom: 0px;
+    }
+
+    .user-welcome-in img {
+        height: 100px;
+    }
+
+    .user-welcome-in h4 {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+    a.user-welcome-btn {
+        margin: 10px 0 0px 0;
+    }
+
+    /* USER-WELCOME */
+
+    /* BUY-EMAILS */
+
+    .dom-authe-wrap h1 {
+        font-size: 27px;
+    }
+
+    .dom-authe-wrap form {
+        width: 90%;
+    }
+
+    .dom-authe-top {
+        width: 89.6%;
+    }
+
+    .create-emails-wrap {
+        gap: 15px 10px;
+    }
+
+    .create-emails-in {
+        width: 89.6%;
+    }
+
+    .create-emails-in p {
+        font-size: 13px;
+        padding: 0px 8px;
+    }
+
+    .create-emails-in input[type="text"],
+    .create-emails-in input[type="password"] {
+        padding-right: 120px;
+    }
+
+    section.right-panel.active .dom-authe-top {
+        width: 93.9%;
+    }
+
+    section.right-panel.active .create-emails-in {
+        width: 93.9%;
+    }
+
+
+    /* BUY-EMAILS */
+
+    /* TRANSACTION-HISTORY */
+
+    .right-panel-top form {
+        height: auto;
+        align-items: flex-start;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .right-panel-top form input,
+    .right-panel-top form button {
+        height: 40px !important;
+        margin-left: 0;
+    }
+
+    .right-panel-top form input.right-panel-top-search {
+        width: 100%;
+    }
+
+    .right-panel-top form button {
+        width: auto;
+        text-align: left;
+        margin-left: 0;
+    }
+
+    .right-panel-pagination ul li a {
+        font-size: 14px;
+        font-weight: 500;
+        width: 30px;
+        height: 30px;
+    }
+
+    .transaction-wrap table tr th,
+    .transaction-wrap table tr td {
+        font-size: 14px;
+        padding: 0.5rem 0.8rem;
+    }
+
+    section.right-panel.active .right-panel-top form {
+        flex-direction: unset;
+    }
+
+    section.right-panel.active .right-panel-top form input.right-panel-top-search {
+        width: 40%;
+    }
+
+    section.right-panel.active .right-panel-top form input.right-panel-top-daterange {
+        width: 130px;
+    }
+
+    section.right-panel.active .right-panel-top form button {
+        width: auto;
+    }
+
+    .right-panel-pagination {
+        padding: 20px 0 10px 0;
+    }
+
+    /* TRANSACTION-HISTORY */
+
+    /* SEO-OPTIMIZATION */
+
+    .seo-optimization-top h1 {
+        font-size: 22px;
+        line-height: normal;
+    }
+
+    .seo-optimization-top p {
+        font-size: 15px;
+    }
+
+    /* COMMAND-CENTER-PAGE */
+
+    section.right-panel .seo-optimization-wrap .row .col-md-6 {
+        width: 100%;
+    }
+
+    section.right-panel.active .seo-optimization-wrap .row .col-md-6 {
+        width: 50%;
+    }
+
+    section.right-panel.active .seo-optimization-wrap .row .col-md-6 .command-center-in {
+        flex-direction: unset;
+        text-align: left;
+    }
+
+    section.right-panel.active .seo-optimization-wrap .row .col-md-6 .command-center-in h2 {
+        font-size: 16px;
+    }
+
+    section.right-panel.active .seo-optimization-wrap .row .col-md-6 .command-center-in p {
+        font-size: 13px;
+    }
+
+    .command-center-image {
+        width: 40%;
+    }
+
+    .command-center-in h2 {
+        font-size: 18px;
+    }
+
+    .command-center-in p {
+        font-size: 16px;
+    }
+
+    /* COMMAND-CENTER-PAGE */
+
+    /* SEO-OPTIMIZATION */
+
+    /* EMAILS-MANAGEMENT-PAGE */
+
+    .custom-popup .modal-body img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .custom-popup .modal-body h1 {
+        font-size: 24px;
+        margin-bottom: 10px;
+    }
+
+    .custom-popup .modal-body p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    /* EMAILS-MANAGEMENT-PAGE */
+
+    /* SEO-GROWTH-PAGE */
+    .seo-growth-wrap {
+        justify-content: space-evenly;
+        gap: 10px;
+    }
+
+    .seo-growth-in {
+        width: 90%;
+    }
+
+    .seo-growth-wrap h2 {
+        font-size: 14px;
+    }
+
+    .seo-growth-in-top {
+        width: 90%;
+        margin: auto;
+    }
+
+    .seo-growth-in-top h3 {
+        font-size: 14px;
+    }
+
+    .seo-growth-in-mid {
+        margin: 20px 0;
+    }
+
+    .frequency-in button {
+        font-size: 14px;
+        padding: 0.4rem 0.5rem;
+    }
+
+    .seo-growth-in-bottom {
+        gap: 10px;
+    }
+
+    .seo-growth-in-bottom h4 {
+        font-size: 14px;
+        text-align: center;
+    }
+
+    /* SEO-GROWTH-PAGE */
+
+    /* PAYMENT-POPUP */
+
+    .payment-modal {
+        width: 100%;
+    }
+
+    .payment-option-code .verification-code {
+        flex-wrap: wrap;
+    }
+
+    .payment-option-code .verification-code input.verification-code-in.inputs {
+        height: 32px;
+        width: 32px;
+    }
+
+    /* PAYMENT-POPUP */
+
+    /* SEO-GENERATE-REPORT */
+
+    .dom-authe-wrap.generate-report-wrap .generate-report-options {
+        flex-wrap: wrap;
+    }
+
+    .dom-authe-wrap.generate-report-wrap .generate-report-options label {
+        width: 30%;
+        padding: 0.6rem 0rem;
+    }
+
+    .dom-authe-wrap.generate-report-wrap .dom-authe-top.generate-report-in input[type="text"] {
+        width: 100%;
+    }
+
+    .dom-authe-wrap.generate-report-wrap .dom-authe-top span.info-text {
+        width: 180px;
+    }
+
+    /* SEO-GENERATE-REPORT */
+
+    /* PAYMENT-POPUP */
+
+    #payment-popup .modal-dialog {
+        margin: 1rem auto;
+    }
+
+    /* PAYMENT-POPUP */
+
+    /* SEO-SUBSCRIPTION-PLANS */
+
+    .subscription-time label {
+        font-size: 15px;
+        padding: 0.6rem 3rem;
+    }
+
+    .subscription-in {
+        width: 80%;
+    }
+
+    .subscription-item {
+        width: 100%;
+        padding: 1rem;
+    }
+
+    .subscription-item h3 {
+        font-size: 22px;
+        line-height: 30px;
+    }
+
+    .subscription-item h4 {
+        font-size: 20px;
+    }
+
+    .subscription-item p {
+        font-size: 15px;
+    }
+
+    section.right-panel.active .subscription-in {
+        width: 95%;
+    }
+
+    section.right-panel.active .subscription-item {
+        width: 45%;
+    }
+
+    /* SEO-SUBSCRIPTION-PLANS */
+}
+
+@media only screen and (min-width:768px) and (max-width:799px) {
+
+    /* SIGN-IN-UP-FLOW */
+    .ripple-effect {
+        height: 380px;
+        width: 380px;
+    }
+
+    .ripple-effect img {
+        width: 200px;
+    }
+
+    .signin-flow-in {
+        padding: 2rem 1rem !important;
+    }
+
+    .signin-flow-in-top-icon {
+        width: 90px;
+        height: 90px;
+    }
+
+    .signin-flow-in form .field-in {
+        height: 40px;
+    }
+
+    .signin-flow-in h1 {
+        font-size: 24px;
+    }
+
+    .remember-forgot {
+        flex-wrap: wrap;
+    }
+
+    .remember-forgot label {
+        font-size: 15px;
+    }
+
+    .remember-forgot label input[type="checkbox"] {
+        width: 14px;
+        height: 14px;
+    }
+
+    .remember-forgot .forgot-link {
+        font-size: 15px;
+    }
+
+    .signin-flow {
+        padding: 0.6rem 3rem;
+        font-size: 15px;
+    }
+
+    .signin-flow-in p {
+        font-size: 15px;
+    }
+
+    .password-eye {
+        width: 15px;
+        height: 15px;
+    }
+
+    .signin-flow-in h2 {
+        font-size: 15px;
+        line-height: normal;
+    }
+
+    .signin-flow-in h2 br {
+        display: none;
+    }
+
+    .verification-code {
+        gap: 15px;
+    }
+
+    .verification-code-in {
+        height: 45px;
+        width: 45px;
+        font-size: 15px;
+    }
+
+    .agree-checkbox {
+        width: 100%;
+        font-size: 15px;
+    }
+
+    .agree-checkbox a br {
+        display: none;
+    }
+
+    #congratulations-popup.custom-popup .modal-body h1 {
+        font-size: 28px;
+    }
+
+    #congratulations-popup.custom-popup .modal-body img {
+        width: 90px;
+        height: 90px;
+    }
+
+    #congratulations-popup.custom-popup .modal-body p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    .custom-popup .modal-body .bottom-btn {
+        padding: 0.5rem 2rem;
+        font-size: 15px;
+    }
+
+    #congratulations-popup.custom-popup .modal-body {
+        padding: 2rem 1rem 2rem 1rem;
+    }
+
+    .agree-checkbox input[type="checkbox"] {
+        top: 2px;
+    }
+
+    .custom-popup .modal-dialog {
+        max-width: 50% !important;
+    }
+
+    #congratulations-popup.custom-popup .modal-dialog {
+        max-width: 45% !important;
+    }
+
+    /* SIGN-IN-UP-FLOW */
+
+    /* GLOBEL-PAGES-CSS */
+
+    .header-logo {
+        width: 160px;
+    }
+
+    .header-user {
+        border: 1px solid var(--bs-white);
+    }
+
+    .header-hamburger {
+        margin-right: auto;
+        margin-left: 20px;
+    }
+
+    .header-hamburger button {
+        font-size: 25px;
+    }
+
+    .header-user p {
+        font-size: 14px;
+    }
+
+    .main-wrap {
+        width: 100%;
+        height: auto;
+        padding: 1rem !important;
+    }
+
+    section.side-nav {
+        width: 40%;
+    }
+
+    section.side-nav.active {
+        display: none;
+    }
+
+    section.right-panel.active {
+        width: 100%;
+    }
+
+    section.right-panel {
+        width: 60%;
+    }
+
+    .nav-logo {
+        width: 80px;
+    }
+
+    nav.nav-list .nav-item {
+        font-size: 14px;
+    }
+
+    .nav-icon {
+        width: 25px;
+        height: 25px;
+    }
+
+    nav.nav-list .nav-item a {
+        padding: 0.5rem;
+    }
+
+    nav.nav-list .nav-item i {
+        font-size: 13px;
+    }
+
+    .nav-item-dropdown {
+        font-size: 14px;
+    }
+
+    #logout-popup.custom-popup .modal-body img {
+        width: 70px;
+        height: 70px;
+    }
+
+    #logout-popup.custom-popup .modal-body h1 {
+        font-size: 24px;
+    }
+
+    #logout-popup.custom-popup .modal-body p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    /* GLOBEL-PAGES-CSS */
+
+    /* USER-WELCOME */
+
+    .user-welcome-wrap h1 {
+        font-size: 28px;
+        margin: 0px 0 20px 0;
+    }
+
+    .user-welcome-wrap h2 {
+        font-size: 15px;
+        margin: 0px 0 20px 0;
+        line-height: 25px;
+    }
+
+    .user-welcome-wrap h3 {
+        font-size: 20px;
+        margin-top: 0;
+    }
+
+    .user-welcome-wrap .col-md-6 {
+        margin-bottom: 20px;
+    }
+
+    .user-welcome-wrap .col-md-6 .user-welcome-in {
+        margin-bottom: 0px;
+    }
+
+    .user-welcome-in img {
+        height: 100px;
+    }
+
+    .user-welcome-in h4 {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+    a.user-welcome-btn {
+        margin: 10px 0 0px 0;
+    }
+
+    /* USER-WELCOME */
+
+    /* BUY-EMAILS */
+
+    .dom-authe-wrap h1 {
+        font-size: 27px;
+    }
+
+    .dom-authe-wrap form {
+        width: 90%;
+    }
+
+    .dom-authe-top {
+        width: 89.6%;
+    }
+
+    .create-emails-wrap {
+        gap: 15px 10px;
+    }
+
+    .create-emails-in {
+        width: 89.6%;
+    }
+
+    .create-emails-in p {
+        font-size: 13px;
+        padding: 0px 8px;
+    }
+
+    .create-emails-in input[type="text"],
+    .create-emails-in input[type="password"] {
+        padding-right: 120px;
+    }
+
+    section.right-panel.active .dom-authe-top {
+        width: 93.9%;
+    }
+
+    section.right-panel.active .create-emails-in {
+        width: 93.9%;
+    }
+
+
+    /* BUY-EMAILS */
+
+    /* TRANSACTION-HISTORY */
+
+    .right-panel-top form {
+        height: auto;
+        align-items: flex-start;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .right-panel-top form input,
+    .right-panel-top form button {
+        height: 40px !important;
+        margin-left: 0;
+    }
+
+    .right-panel-top form input.right-panel-top-search {
+        width: 100%;
+    }
+
+    .right-panel-top form button {
+        width: auto;
+        text-align: left;
+        margin-left: 0;
+    }
+
+    .right-panel-pagination ul li a {
+        font-size: 14px;
+        font-weight: 500;
+        width: 30px;
+        height: 30px;
+    }
+
+    .transaction-wrap table tr th,
+    .transaction-wrap table tr td {
+        font-size: 14px;
+        padding: 0.5rem 0.8rem;
+    }
+
+    section.right-panel.active .right-panel-top form {
+        flex-direction: unset;
+    }
+
+    section.right-panel.active .right-panel-top form input.right-panel-top-search {
+        width: 40%;
+    }
+
+    section.right-panel.active .right-panel-top form input.right-panel-top-daterange {
+        width: 130px;
+    }
+
+    section.right-panel.active .right-panel-top form button {
+        width: auto;
+    }
+
+    .right-panel-pagination {
+        padding: 20px 0 10px 0;
+    }
+
+    /* TRANSACTION-HISTORY */
+
+    /* SEO-OPTIMIZATION */
+
+    .seo-optimization-top h1 {
+        font-size: 22px;
+        line-height: normal;
+    }
+
+    .seo-optimization-top p {
+        font-size: 15px;
+    }
+
+    /* COMMAND-CENTER-PAGE */
+
+    section.right-panel .seo-optimization-wrap .row .col-md-6 {
+        width: 100%;
+    }
+
+    section.right-panel.active .seo-optimization-wrap .row .col-md-6 {
+        width: 50%;
+    }
+
+    section.right-panel.active .seo-optimization-wrap .row .col-md-6 .command-center-in {
+        flex-direction: unset;
+        text-align: left;
+    }
+
+    section.right-panel.active .seo-optimization-wrap .row .col-md-6 .command-center-in h2 {
+        font-size: 16px;
+    }
+
+    section.right-panel.active .seo-optimization-wrap .row .col-md-6 .command-center-in p {
+        font-size: 13px;
+    }
+
+    .command-center-image {
+        width: 40%;
+    }
+
+    .command-center-in h2 {
+        font-size: 18px;
+    }
+
+    .command-center-in p {
+        font-size: 16px;
+    }
+
+    /* COMMAND-CENTER-PAGE */
+
+    /* SEO-OPTIMIZATION */
+
+    /* EMAILS-MANAGEMENT-PAGE */
+
+    .custom-popup .modal-body img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .custom-popup .modal-body h1 {
+        font-size: 24px;
+        margin-bottom: 10px;
+    }
+
+    .custom-popup .modal-body p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    /* EMAILS-MANAGEMENT-PAGE */
+
+    /* SEO-GROWTH-PAGE */
+    .seo-growth-wrap {
+        justify-content: space-evenly;
+        gap: 8px;
+    }
+
+    .seo-growth-in {
+        width: 90%;
+    }
+
+    .seo-growth-wrap h2 {
+        font-size: 14px;
+    }
+
+    .seo-growth-in-top {
+        width: 100%;
+        margin: auto;
+    }
+
+    .seo-growth-in-top h3 {
+        font-size: 14px;
+    }
+
+    .seo-growth-in-mid {
+        margin: 20px 0;
+    }
+
+    .frequency-in button {
+        font-size: 14px;
+        padding: 0.4rem 0.5rem;
+    }
+
+    .seo-growth-in-bottom {
+        gap: 10px;
+    }
+
+    .seo-growth-in-bottom h4 {
+        font-size: 14px;
+        text-align: center;
+    }
+
+    /* SEO-GROWTH-PAGE */
+
+    /* PAYMENT-POPUP */
+
+    .payment-modal {
+        width: 100%;
+    }
+
+    .payment-option-code .verification-code {
+        flex-wrap: wrap;
+    }
+
+    .payment-option-code .verification-code input.verification-code-in.inputs {
+        height: 32px;
+        width: 32px;
+    }
+
+    /* PAYMENT-POPUP */
+
+    /* SEO-GENERATE-REPORT */
+
+    .dom-authe-wrap.generate-report-wrap .generate-report-options {
+        flex-wrap: wrap;
+    }
+
+    .dom-authe-wrap.generate-report-wrap .generate-report-options label {
+        width: 30%;
+        padding: 0.6rem 0rem;
+    }
+
+    .dom-authe-wrap.generate-report-wrap .dom-authe-top.generate-report-in input[type="text"] {
+        width: 100%;
+    }
+
+    .dom-authe-wrap.generate-report-wrap .dom-authe-top span.info-text {
+        width: 180px;
+    }
+
+    /* SEO-GENERATE-REPORT */
+
+    /* PAYMENT-POPUP */
+
+    #payment-popup .modal-dialog {
+        margin: 1rem auto;
+    }
+
+    /* PAYMENT-POPUP */
+
+    /* SEO-SUBSCRIPTION-PLANS */
+
+    .subscription-time label {
+        font-size: 15px;
+        padding: 0.6rem 3rem;
+    }
+
+    .subscription-in {
+        width: 80%;
+    }
+
+    .subscription-item {
+        width: 100%;
+        padding: 1rem;
+    }
+
+    .subscription-item h3 {
+        font-size: 22px;
+        line-height: 30px;
+    }
+
+    .subscription-item h4 {
+        font-size: 20px;
+    }
+
+    .subscription-item p {
+        font-size: 15px;
+    }
+
+    section.right-panel.active .subscription-in {
+        width: 95%;
+    }
+
+    section.right-panel.active .subscription-item {
+        width: 45%;
+    }
+
+    /* SEO-SUBSCRIPTION-PLANS */
+}
+
+@media only screen and (min-width:480px) and (max-width:767px) {
+    /* SIGN-IN-UP-FLOW */
+
+    .signin-flow-wrap {
+        flex-direction: column;
+        height: auto;
+        padding-bottom: 0.8rem;
+    }
+
+    .ripple-effect {
+        width: 300px;
+        height: 300px;
+        position: relative;
+        margin: 10px 0;
+    }
+
+    .ripple-effect img {
+        width: 180px;
+    }
+
+    .signin-flow-in {
+        padding: 1rem !important;
+        padding-top: 2rem !important;
+    }
+
+    .signin-flow-in-top-icon {
+        width: 90px;
+        height: 90px;
+    }
+
+    .signin-flow-in form .field-in {
+        height: 40px;
+    }
+
+    .signin-flow-in h1 {
+        font-size: 24px;
+    }
+
+    .remember-forgot {
+        flex-wrap: wrap;
+    }
+
+    .remember-forgot label {
+        font-size: 15px;
+    }
+
+    .remember-forgot label input[type="checkbox"] {
+        width: 14px;
+        height: 14px;
+    }
+
+    .remember-forgot .forgot-link {
+        font-size: 15px;
+    }
+
+    .signin-flow {
+        padding: 0.6rem 3rem;
+        font-size: 15px;
+    }
+
+    .signin-flow-in p {
+        font-size: 15px;
+    }
+
+    .password-eye {
+        width: 15px;
+        height: 15px;
+    }
+
+    .signin-flow-in h2 {
+        font-size: 15px;
+        line-height: normal;
+    }
+
+    .signin-flow-in h2 br {
+        display: none;
+    }
+
+    .verification-code {
+        gap: 15px;
+    }
+
+    .verification-code-in {
+        height: 45px;
+        width: 45px;
+        font-size: 15px;
+    }
+
+    .agree-checkbox {
+        width: 100%;
+        font-size: 15px;
+    }
+
+    .agree-checkbox a br {
+        display: none;
+    }
+
+    #congratulations-popup.custom-popup .modal-body h1 {
+        font-size: 24px;
+    }
+
+    #congratulations-popup.custom-popup .modal-body img {
+        width: 90px;
+        height: 90px;
+    }
+
+    #congratulations-popup.custom-popup .modal-body p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    .custom-popup .modal-body .bottom-btn {
+        padding: 0.4rem 2rem;
+        font-size: 15px;
+    }
+
+    #congratulations-popup.custom-popup .modal-body {
+        padding: 1rem;
+    }
+
+    .agree-checkbox input[type="checkbox"] {
+        top: 2px;
+    }
+
+    .custom-popup .modal-dialog {
+        max-width: 70% !important;
+    }
+
+    /* SIGN-IN-UP-FLOW */
+
+    /* GLOBEL-PAGES-CSS */
+
+    .header-logo {
+        width: 140px;
+    }
+
+    .header-user {
+        border: 1px solid var(--bs-white);
+        padding: 0.3rem 0.5rem 0.3rem 0.3rem;
+        gap: 5px;
+    }
+
+    .header-hamburger {
+        margin-right: 10px;
+        margin-left: auto;
+    }
+
+    .header-hamburger button {
+        font-size: 25px;
+    }
+
+    .header-user p {
+        font-size: 14px;
+    }
+
+    .main-wrap {
+        width: 100%;
+        height: auto;
+        padding: 1rem !important;
+    }
+
+    section.side-nav {
+        display: none;
+    }
+
+    section.side-nav.active {
+        display: flex;
+        width: 100%;
+        padding: 1.5rem 1rem;
+    }
+
+    section.right-panel.active {
+        display: none;
+    }
+
+    section.right-panel {
+        width: 100%;
+    }
+
+    .nav-logo {
+        width: 80px;
+    }
+
+    nav.nav-list .nav-item {
+        font-size: 14px;
+    }
+
+    .nav-icon {
+        width: 25px;
+        height: 25px;
+    }
+
+    nav.nav-list .nav-item a {
+        padding: 0.5rem;
+    }
+
+    nav.nav-list .nav-item i {
+        font-size: 13px;
+    }
+
+    .nav-item-dropdown {
+        font-size: 14px;
+    }
+
+    #logout-popup.custom-popup .modal-body img {
+        width: 70px;
+        height: 70px;
+    }
+
+    #logout-popup.custom-popup .modal-body h1 {
+        font-size: 24px;
+    }
+
+    #logout-popup.custom-popup .modal-body p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    /* GLOBEL-PAGES-CSS */
+
+    /* USER-WELCOME */
+
+    .user-welcome-wrap h1 {
+        font-size: 28px;
+        margin: 0px 0 20px 0;
+    }
+
+    .user-welcome-wrap h2 {
+        font-size: 15px;
+        margin: 0px 0 20px 0;
+        line-height: 25px;
+    }
+
+    .user-welcome-wrap h3 {
+        font-size: 20px;
+        margin: 0px 0 20px 0;
+    }
+
+    .user-welcome-in {
+        height: auto;
+        margin-bottom: 20px;
+    }
+
+    .user-welcome-in img {
+        height: 100px;
+    }
+
+    .user-welcome-in h4 {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+    .user-welcome-in h4 br {
+        display: none;
+    }
+
+    a.user-welcome-btn {
+        margin: 10px 0 0px 0;
+    }
+
+    /* USER-WELCOME */
+
+    /* BUY-EMAILS */
+
+    .dom-authe-wrap h1 {
+        font-size: 27px;
+    }
+
+    .dom-authe-wrap form {
+        width: 90%;
+    }
+
+    .dom-authe-top {
+        width: 90%;
+    }
+
+    .create-emails-wrap {
+        gap: 15px 10px;
+        align-items: flex-start;
+    }
+
+    .create-emails-in {
+        width: 90%;
+    }
+
+    .create-emails-in p {
+        font-size: 13px;
+        padding: 0px 8px;
+    }
+
+    .create-emails-in input[type="text"],
+    .create-emails-in input[type="password"] {
+        padding-right: 120px;
+    }
+
+
+    /* BUY-EMAILS */
+
+    /* TRANSACTION-HISTORY */
+    .right-panel-top form {
+        height: auto;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .right-panel-top form input,
+    .right-panel-top form button {
+        height: 40px !important;
+        width: 100% !important;
+        margin-left: 0;
+    }
+
+    input.right-panel-top-daterange {
+        padding: 0rem 0.5rem 0rem 2.5rem;
+        text-align: left;
+    }
+
+    .right-panel-pagination ul li a {
+        font-size: 14px;
+        font-weight: 500;
+        width: 30px;
+        height: 30px;
+    }
+
+    .transaction-wrap table tr th,
+    .transaction-wrap table tr td {
+        font-size: 14px;
+        padding: 0.5rem 0.8rem;
+    }
+
+    /* TRANSACTION-HISTORY */
+
+    /* SEO-OPTIMIZATION */
+
+    .seo-optimization-top h1 {
+        font-size: 22px;
+        line-height: normal;
+    }
+
+    .seo-optimization-top p {
+        font-size: 15px;
+    }
+
+    /* COMMAND-CENTER-PAGE */
+    .command-center-text h2 {
+        font-size: 18px;
+    }
+
+    .command-center-text p {
+        font-size: 15px;
+    }
+
+    /* COMMAND-CENTER-PAGE */
+
+    /* SEO-OPTIMIZATION */
+
+    /* EMAILS-MANAGEMENT-PAGE */
+
+    .custom-popup .modal-body img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .custom-popup .modal-body h1 {
+        font-size: 24px;
+        margin-bottom: 10px;
+    }
+
+    .custom-popup .modal-body p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    /* EMAILS-MANAGEMENT-PAGE */
+
+    /* SEO-GROWTH-PAGE */
+    .seo-growth-wrap {
+        justify-content: space-evenly;
+        gap: 8px;
+    }
+
+    .seo-growth-in {
+        width: 100%;
+    }
+
+    .seo-growth-wrap h2 {
+        font-size: 14px;
+    }
+
+    .seo-growth-in-top {
+        width: 95%;
+        margin: auto;
+    }
+
+    .seo-growth-in-top h3 {
+        font-size: 14px;
+    }
+
+    .seo-growth-in-mid {
+        margin: 20px 0;
+    }
+
+    .frequency-in button {
+        font-size: 14px;
+        padding: 0.4rem 0.5rem;
+    }
+
+    .seo-growth-in-bottom {
+        gap: 10px;
+    }
+
+    .seo-growth-in-bottom h4 {
+        font-size: 14px;
+        text-align: center;
+    }
+
+    /* SEO-GROWTH-PAGE */
+
+    /* PAYMENT-POPUP */
+
+    .payment-modal {
+        width: 100%;
+    }
+
+    .payment-option-code .verification-code {
+        flex-wrap: wrap;
+    }
+
+    .payment-option-code .verification-code input.verification-code-in.inputs {
+        height: 37px;
+        width: 37px;
+    }
+
+    /* PAYMENT-POPUP */
+
+    /* SEO-GENERATE-REPORT */
+
+    .dom-authe-wrap.generate-report-wrap .generate-report-options {
+        flex-wrap: wrap;
+    }
+
+    .dom-authe-wrap.generate-report-wrap .generate-report-options label {
+        width: 30%;
+        padding: 0.6rem 0rem;
+    }
+
+    .dom-authe-wrap.generate-report-wrap .dom-authe-top.generate-report-in input[type="text"] {
+        width: 100%;
+    }
+
+    .dom-authe-wrap.generate-report-wrap .dom-authe-top span.info-text {
+        width: 120px;
+    }
+
+    /* SEO-GENERATE-REPORT */
+
+    /* SEO-SUBSCRIPTION-PLANS */
+
+    .subscription-time label {
+        font-size: 15px;
+        padding: 0.6rem 3rem;
+    }
+
+    .subscription-in {
+        width: 80%;
+    }
+
+    .subscription-item {
+        width: 100%;
+        padding: 1rem;
+    }
+
+    .subscription-item h3 {
+        font-size: 22px;
+        line-height: 30px;
+    }
+
+    .subscription-item h4 {
+        font-size: 20px;
+    }
+
+    .subscription-item p {
+        font-size: 15px;
+    }
+
+    /* SEO-SUBSCRIPTION-PLANS */
+
+}
+
+@media only screen and (min-width:390px) and (max-width:479px) {
+    /* SIGN-IN-UP-FLOW */
+
+    .signin-flow-wrap {
+        flex-direction: column;
+        height: auto;
+        padding-bottom: 0.8rem;
+    }
+
+    .ripple-effect {
+        width: 300px;
+        height: 300px;
+        position: relative;
+        margin: 10px 0;
+    }
+
+    .ripple-effect img {
+        width: 180px;
+    }
+
+    .signin-flow-in {
+        padding: 1rem !important;
+        padding-top: 1.8rem !important;
+    }
+
+    .signin-flow-in-top-icon {
+        width: 90px;
+        height: 90px;
+    }
+
+    .signin-flow-in form .field-in {
+        height: 40px;
+    }
+
+    .signin-flow-in h1 {
+        font-size: 24px;
+    }
+
+    .remember-forgot {
+        flex-wrap: wrap;
+    }
+
+    .remember-forgot label {
+        font-size: 15px;
+    }
+
+    .remember-forgot label input[type="checkbox"] {
+        width: 14px;
+        height: 14px;
+    }
+
+    .remember-forgot .forgot-link {
+        font-size: 15px;
+    }
+
+    .signin-flow {
+        padding: 0.6rem 3rem;
+        font-size: 15px;
+    }
+
+    .signin-flow-in p {
+        font-size: 15px;
+    }
+
+    .password-eye {
+        width: 15px;
+        height: 15px;
+    }
+
+    .signin-flow-in h2 {
+        font-size: 14px;
+        line-height: normal;
+    }
+
+    .signin-flow-in h2 br {
+        display: none;
+    }
+
+    .verification-code {
+        gap: 15px;
+    }
+
+    .verification-code-in {
+        height: 45px;
+        width: 45px;
+        font-size: 15px;
+    }
+
+    .agree-checkbox {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .agree-checkbox a br {
+        display: none;
+    }
+
+    #congratulations-popup.custom-popup .modal-body h1 {
+        font-size: 24px;
+    }
+
+    #congratulations-popup.custom-popup .modal-body img {
+        width: 90px;
+        height: 90px;
+    }
+
+    #congratulations-popup.custom-popup .modal-body p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    #congratulations-popup.custom-popup .modal-body p br {
+        display: none;
+    }
+
+    .custom-popup .modal-body .bottom-btn {
+        padding: 0.4rem 2rem;
+        font-size: 15px;
+    }
+
+    #congratulations-popup.custom-popup .modal-body {
+        padding: 1rem;
+    }
+
+    .agree-checkbox input[type="checkbox"] {
+        top: 2px;
+    }
+
+    .custom-popup .modal-dialog {
+        max-width: 85% !important;
+    }
+
+    /* SIGN-IN-UP-FLOW */
+
+    /* GLOBEL-PAGES-CSS */
+
+    .header-logo {
+        width: 140px;
+    }
+
+    .header-user {
+        border: 1px solid var(--bs-white);
+        padding: 0.3rem 0.5rem 0.3rem 0.3rem;
+        gap: 5px;
+    }
+
+    .header-hamburger {
+        margin-right: 10px;
+        margin-left: auto;
+    }
+
+    .header-hamburger button {
+        font-size: 25px;
+    }
+
+    .header-user p {
+        font-size: 14px;
+    }
+
+    .main-wrap {
+        width: 100%;
+        height: auto;
+        padding: 1rem !important;
+    }
+
+    section.side-nav {
+        display: none;
+    }
+
+    section.side-nav.active {
+        display: flex;
+        width: 100%;
+        padding: 1.5rem 1rem;
+    }
+
+    section.right-panel.active {
+        display: none;
+    }
+
+    section.right-panel {
+        width: 100%;
+    }
+
+    .nav-logo {
+        width: 80px;
+    }
+
+    nav.nav-list .nav-item {
+        font-size: 14px;
+    }
+
+    .nav-icon {
+        width: 25px;
+        height: 25px;
+    }
+
+    nav.nav-list .nav-item a {
+        padding: 0.5rem;
+    }
+
+    nav.nav-list .nav-item i {
+        font-size: 13px;
+    }
+
+    .nav-item-dropdown {
+        font-size: 14px;
+    }
+
+    #logout-popup.custom-popup .modal-body img {
+        width: 70px;
+        height: 70px;
+    }
+
+    #logout-popup.custom-popup .modal-body h1 {
+        font-size: 24px;
+    }
+
+    #logout-popup.custom-popup .modal-body p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    /* GLOBEL-PAGES-CSS */
+
+    /* USER-WELCOME */
+
+    .user-welcome-wrap h1 {
+        font-size: 28px;
+        margin: 0px 0 20px 0;
+    }
+
+    .user-welcome-wrap h2 {
+        font-size: 15px;
+        margin: 0px 0 20px 0;
+        line-height: 25px;
+    }
+
+    .user-welcome-wrap h3 {
+        font-size: 20px;
+        margin: 0px 0 20px 0;
+    }
+
+    .user-welcome-in {
+        height: auto;
+        margin-bottom: 20px;
+    }
+
+    .user-welcome-in img {
+        height: 100px;
+    }
+
+    .user-welcome-in h4 {
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    a.user-welcome-btn {
+        margin: 10px 0 0px 0;
+    }
+
+    /* USER-WELCOME */
+
+    /* BUY-EMAILS */
+
+    .dom-authe-wrap h1 {
+        font-size: 27px;
+    }
+
+    .dom-authe-wrap form {
+        width: 90%;
+    }
+
+    .dom-authe-top {
+        width: 86.4%;
+    }
+
+    .create-emails-wrap {
+        gap: 15px 10px;
+        align-items: flex-start;
+    }
+
+    .create-emails-in {
+        width: 86.4%;
+        height: auto;
+        flex-wrap: wrap;
+    }
+
+    .create-emails-in p {
+        font-size: 13px;
+        height: auto;
+        padding: 0px 8px;
+        position: relative;
+        width: 100%;
+        border-left: 0;
+        border-top: 1px solid var(--primary-color);
+    }
+
+    .create-emails-in input[type="text"],
+    .create-emails-in input[type="password"] {
+        padding-right: 10px;
+        height: 40px;
+    }
+
+
+    /* BUY-EMAILS */
+    /* TRANSACTION-HISTORY */
+    .right-panel-top form {
+        height: auto;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .right-panel-top form input,
+    .right-panel-top form button {
+        height: 40px !important;
+        width: 100% !important;
+        margin-left: 0;
+    }
+
+    input.right-panel-top-daterange {
+        padding: 0rem 0.5rem 0rem 2.5rem;
+        text-align: left;
+    }
+
+    .right-panel-pagination ul li a {
+        font-size: 14px;
+        font-weight: 500;
+        width: 30px;
+        height: 30px;
+    }
+
+    .transaction-wrap table tr th,
+    .transaction-wrap table tr td {
+        font-size: 14px;
+        padding: 0.5rem 0.8rem;
+    }
+
+    /* TRANSACTION-HISTORY */
+
+    /* SEO-OPTIMIZATION */
+
+    .seo-optimization-top h1 {
+        font-size: 22px;
+        line-height: normal;
+    }
+
+    .seo-optimization-top p {
+        font-size: 15px;
+    }
+
+    /* COMMAND-CENTER-PAGE */
+
+    .command-center-in {
+        align-items: center;
+        text-align: center;
+        flex-direction: column;
+    }
+
+    .command-center-image {
+        width: 50%;
+    }
+
+    /* COMMAND-CENTER-PAGE */
+
+    /* SEO-OPTIMIZATION */
+
+    /* EMAILS-MANAGEMENT-PAGE */
+
+    .custom-popup .modal-body img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .custom-popup .modal-body h1 {
+        font-size: 24px;
+        margin-bottom: 10px;
+    }
+
+    .custom-popup .modal-body p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    /* EMAILS-MANAGEMENT-PAGE */
+
+    /* SEO-GROWTH-PAGE */
+    .seo-growth-wrap {
+        justify-content: space-evenly;
+        gap: 8px;
+    }
+
+    .seo-growth-in {
+        width: 100%;
+    }
+
+    .seo-growth-wrap h2 {
+        font-size: 14px;
+    }
+
+    .seo-growth-in-top {
+        width: 80%;
+        margin: auto;
+    }
+
+    .seo-growth-in-top h3 {
+        font-size: 14px;
+    }
+
+    .seo-growth-in-mid {
+        margin: 20px 0;
+    }
+
+    .frequency-in button {
+        font-size: 14px;
+        padding: 0.4rem 0.5rem;
+    }
+
+    .seo-growth-in-bottom {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .seo-growth-in-bottom h4 {
+        font-size: 14px;
+        text-align: center;
+    }
+
+    /* SEO-GROWTH-PAGE */
+
+    /* PAYMENT-POPUP */
+
+    .payment-modal {
+        width: 100%;
+    }
+
+    .payment-option-code .verification-code {
+        flex-wrap: wrap;
+    }
+
+    .payment-option-code .verification-code input.verification-code-in.inputs {
+        height: 37px;
+        width: 37px;
+    }
+
+    /* PAYMENT-POPUP */
+
+    /* SEO-GENERATE-REPORT */
+
+    .dom-authe-wrap.generate-report-wrap .generate-report-options {
+        flex-wrap: wrap;
+    }
+
+    .dom-authe-wrap.generate-report-wrap .generate-report-options label {
+        width: 47%;
+        padding: 0.6rem 0rem;
+    }
+
+    .dom-authe-wrap.generate-report-wrap .dom-authe-top.generate-report-in input[type="text"] {
+        width: 100%;
+    }
+
+    .dom-authe-wrap.generate-report-wrap .dom-authe-top span.info-text {
+        width: 120px;
+    }
+
+    /* SEO-GENERATE-REPORT */
+
+    /* SEO-SUBSCRIPTION-PLANS */
+
+    .subscription-time label {
+        font-size: 15px;
+        padding: 0.5rem 2rem;
+    }
+
+    .subscription-in {
+        width: 85%;
+    }
+
+    .subscription-item {
+        width: 100%;
+        padding: 1rem;
+    }
+
+    .subscription-item h3 {
+        font-size: 22px;
+        line-height: 30px;
+    }
+
+    .subscription-item h4 {
+        font-size: 20px;
+    }
+
+    .subscription-item p {
+        font-size: 15px;
+    }
+
+    /* SEO-SUBSCRIPTION-PLANS */
+}
+
+@media only screen and (min-width:360px) and (max-width:389px) {
+    /* SIGN-IN-UP-FLOW */
+
+    .signin-flow-wrap {
+        flex-direction: column;
+        height: auto;
+        padding-bottom: 0.8rem;
+    }
+
+    .ripple-effect {
+        width: 300px;
+        height: 300px;
+        position: relative;
+        margin: 10px 0;
+    }
+
+    .ripple-effect img {
+        width: 180px;
+    }
+
+    .signin-flow-in {
+        padding: 1rem !important;
+        padding-top: 1.8rem !important;
+    }
+
+    .signin-flow-in-top-icon {
+        width: 90px;
+        height: 90px;
+    }
+
+    .signin-flow-in form .field-in {
+        height: 40px;
+    }
+
+    .signin-flow-in h1 {
+        font-size: 24px;
+    }
+
+    .remember-forgot {
+        flex-wrap: wrap;
+    }
+
+    .remember-forgot label {
+        font-size: 15px;
+    }
+
+    .remember-forgot label input[type="checkbox"] {
+        width: 14px;
+        height: 14px;
+    }
+
+    .remember-forgot .forgot-link {
+        font-size: 15px;
+    }
+
+    .signin-flow {
+        padding: 0.6rem 3rem;
+        font-size: 15px;
+    }
+
+    .signin-flow-in p {
+        font-size: 15px;
+    }
+
+    .password-eye {
+        width: 15px;
+        height: 15px;
+    }
+
+    .signin-flow-in h2 {
+        font-size: 14px;
+        line-height: normal;
+    }
+
+    .signin-flow-in h2 br {
+        display: none;
+    }
+
+    .verification-code {
+        gap: 15px;
+    }
+
+    .verification-code-in {
+        height: 45px;
+        width: 45px;
+        font-size: 15px;
+    }
+
+    .agree-checkbox {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .agree-checkbox a br {
+        display: none;
+    }
+
+    #congratulations-popup.custom-popup .modal-body h1 {
+        font-size: 24px;
+    }
+
+    #congratulations-popup.custom-popup .modal-body img {
+        width: 90px;
+        height: 90px;
+    }
+
+    #congratulations-popup.custom-popup .modal-body p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    #congratulations-popup.custom-popup .modal-body p br {
+        display: none;
+    }
+
+    .custom-popup .modal-body .bottom-btn {
+        padding: 0.4rem 2rem;
+        font-size: 15px;
+    }
+
+    #congratulations-popup.custom-popup .modal-body {
+        padding: 1rem;
+    }
+
+    .agree-checkbox input[type="checkbox"] {
+        top: 2px;
+    }
+
+    .custom-popup .modal-dialog {
+        max-width: 90% !important;
+    }
+
+    /* SIGN-IN-UP-FLOW */
+
+    /* GLOBEL-PAGES-CSS */
+
+    .header-logo {
+        width: 140px;
+    }
+
+    .header-user {
+        border: 1px solid var(--bs-white);
+        padding: 0.3rem 0.5rem 0.3rem 0.3rem;
+        gap: 5px;
+    }
+
+    .header-hamburger {
+        margin-right: 10px;
+        margin-left: auto;
+    }
+
+    .header-hamburger button {
+        font-size: 25px;
+    }
+
+    .header-user p {
+        font-size: 14px;
+    }
+
+    .main-wrap {
+        width: 100%;
+        height: auto;
+        padding: 1rem !important;
+    }
+
+    section.side-nav {
+        display: none;
+    }
+
+    section.side-nav.active {
+        display: flex;
+        width: 100%;
+        padding: 1.5rem 1rem;
+    }
+
+    section.right-panel.active {
+        display: none;
+    }
+
+    section.right-panel {
+        width: 100%;
+    }
+
+    .nav-logo {
+        width: 80px;
+    }
+
+    nav.nav-list .nav-item {
+        font-size: 14px;
+    }
+
+    .nav-icon {
+        width: 25px;
+        height: 25px;
+    }
+
+    nav.nav-list .nav-item a {
+        padding: 0.5rem;
+    }
+
+    nav.nav-list .nav-item i {
+        font-size: 13px;
+    }
+
+    .nav-item-dropdown {
+        font-size: 14px;
+    }
+
+    #logout-popup.custom-popup .modal-body img {
+        width: 70px;
+        height: 70px;
+    }
+
+    #logout-popup.custom-popup .modal-body h1 {
+        font-size: 24px;
+    }
+
+    #logout-popup.custom-popup .modal-body p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    /* GLOBEL-PAGES-CSS */
+
+    /* USER-WELCOME */
+
+    .user-welcome-wrap h1 {
+        font-size: 28px;
+        margin: 0px 0 20px 0;
+    }
+
+    .user-welcome-wrap h2 {
+        font-size: 15px;
+        margin: 0px 0 20px 0;
+        line-height: 25px;
+    }
+
+    .user-welcome-wrap h3 {
+        font-size: 20px;
+        margin: 0px 0 20px 0;
+    }
+
+    .user-welcome-in {
+        height: auto;
+        margin-bottom: 20px;
+    }
+
+    .user-welcome-in img {
+        height: 100px;
+    }
+
+    .user-welcome-in h4 {
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    a.user-welcome-btn {
+        margin: 10px 0 0px 0;
+    }
+
+    /* USER-WELCOME */
+
+    /* BUY-EMAILS */
+
+    .dom-authe-wrap h1 {
+        font-size: 27px;
+    }
+
+    .dom-authe-wrap form {
+        width: 90%;
+    }
+
+    .dom-authe-top {
+        width: 86.4%;
+    }
+
+    .create-emails-wrap {
+        gap: 15px 10px;
+        align-items: flex-start;
+    }
+
+    .create-emails-in {
+        width: 86.4%;
+        height: auto;
+        flex-wrap: wrap;
+    }
+
+    .create-emails-in p {
+        font-size: 13px;
+        height: auto;
+        padding: 0px 8px;
+        position: relative;
+        width: 100%;
+        border-left: 0;
+        border-top: 1px solid var(--primary-color);
+    }
+
+    .create-emails-in input[type="text"],
+    .create-emails-in input[type="password"] {
+        padding-right: 10px;
+        height: 40px;
+    }
+
+
+    /* BUY-EMAILS */
+
+    /* TRANSACTION-HISTORY */
+    .right-panel-top form {
+        height: auto;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .right-panel-top form input,
+    .right-panel-top form button {
+        height: 40px !important;
+        width: 100% !important;
+        margin-left: 0;
+    }
+
+    input.right-panel-top-daterange {
+        padding: 0rem 0.5rem 0rem 2.5rem;
+        text-align: left;
+    }
+
+    .right-panel-pagination ul li a {
+        font-size: 14px;
+        font-weight: 500;
+        width: 30px;
+        height: 30px;
+    }
+
+    .transaction-wrap table tr th,
+    .transaction-wrap table tr td {
+        font-size: 14px;
+        padding: 0.5rem 0.8rem;
+    }
+
+    /* TRANSACTION-HISTORY */
+
+    /* SEO-OPTIMIZATION */
+    .seo-optimization-top h1 {
+        font-size: 22px;
+        line-height: normal;
+    }
+
+    .seo-optimization-top p {
+        font-size: 15px;
+    }
+
+    /* COMMAND-CENTER-PAGE */
+
+    .command-center-in {
+        align-items: center;
+        text-align: center;
+        flex-direction: column;
+    }
+
+    .command-center-image {
+        width: 70%;
+    }
+
+    /* COMMAND-CENTER-PAGE */
+
+    /* SEO-OPTIMIZATION */
+
+    /* EMAILS-MANAGEMENT-PAGE */
+
+    .custom-popup .modal-body img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .custom-popup .modal-body h1 {
+        font-size: 24px;
+        margin-bottom: 10px;
+    }
+
+    .custom-popup .modal-body p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    /* EMAILS-MANAGEMENT-PAGE */
+
+    /* SEO-GROWTH-PAGE */
+    .seo-growth-wrap {
+        justify-content: space-evenly;
+        gap: 8px;
+    }
+
+    .seo-growth-in {
+        width: 100%;
+    }
+
+    .seo-growth-wrap h2 {
+        font-size: 14px;
+    }
+
+    .seo-growth-in-top {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .seo-growth-in-top h3 {
+        font-size: 14px;
+    }
+
+    .seo-growth-in-mid {
+        margin: 20px 0;
+    }
+
+    .frequency-in button {
+        font-size: 14px;
+        padding: 0.4rem 0.5rem;
+    }
+
+    .seo-growth-in-bottom {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .seo-growth-in-bottom h4 {
+        font-size: 14px;
+        text-align: center;
+    }
+
+    /* SEO-GROWTH-PAGE */
+
+    /* PAYMENT-POPUP */
+
+    .payment-modal {
+        width: 100%;
+    }
+
+    .payment-option-code .verification-code {
+        flex-wrap: wrap;
+    }
+
+    .payment-option-code .verification-code input.verification-code-in.inputs {
+        height: 37px;
+        width: 37px;
+    }
+
+    /* PAYMENT-POPUP */
+
+    /* SEO-GENERATE-REPORT */
+
+    .dom-authe-wrap.generate-report-wrap .generate-report-options {
+        flex-wrap: wrap;
+    }
+
+    .dom-authe-wrap.generate-report-wrap .generate-report-options label {
+        width: 47%;
+        padding: 0.6rem 0rem;
+    }
+
+    .dom-authe-wrap.generate-report-wrap .dom-authe-top.generate-report-in input[type="text"] {
+        width: 100%;
+    }
+
+    .dom-authe-wrap.generate-report-wrap .dom-authe-top span.info-text {
+        width: 120px;
+    }
+
+    /* SEO-GENERATE-REPORT */
+
+    /* SEO-SUBSCRIPTION-PLANS */
+
+    .subscription-time label {
+        font-size: 15px;
+        padding: 0.5rem 2rem;
+    }
+
+    .subscription-in {
+        width: 100%;
+    }
+
+    .subscription-item {
+        width: 100%;
+        padding: 1rem;
+    }
+
+    .subscription-item h3 {
+        font-size: 22px;
+        line-height: 30px;
+    }
+
+    .subscription-item h4 {
+        font-size: 20px;
+    }
+
+    .subscription-item p {
+        font-size: 15px;
+    }
+
+    /* SEO-SUBSCRIPTION-PLANS */
+}
+
+@media only screen and (min-width:320px) and (max-width:359px) {
+
+    /* SIGN-IN-UP-FLOW */
+
+    .signin-flow-wrap {
+        flex-direction: column;
+        height: auto;
+        padding-bottom: 0.8rem;
+    }
+
+    .ripple-effect {
+        width: 280px;
+        height: 280px;
+        position: relative;
+        margin: 20px 0;
+    }
+
+    .ripple-effect img {
+        width: 150px;
+    }
+
+    .signin-flow-in {
+        padding: 1rem !important;
+        padding-top: 1.8rem !important;
+    }
+
+    .signin-flow-in-top-icon {
+        width: 80px;
+        height: 80px;
+        margin-bottom: 15px;
+    }
+
+    .signin-flow-in form .field-in {
+        height: 35px;
+        margin-bottom: 15px;
+        border-radius: 8px;
+    }
+
+    .signin-flow-in h1 {
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+
+    .remember-forgot {
+        margin-bottom: 15px;
+        flex-wrap: wrap;
+    }
+
+    .remember-forgot label {
+        font-size: 14px;
+    }
+
+    .remember-forgot label input[type="checkbox"] {
+        width: 13px;
+        height: 13px;
+    }
+
+    .remember-forgot .forgot-link {
+        font-size: 14px;
+    }
+
+    .signin-flow {
+        padding: 0.4rem 2rem;
+        font-size: 15px;
+    }
+
+    .signin-flow-in p {
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+
+    .password-eye {
+        width: 15px;
+        height: 15px;
+    }
+
+    .signin-flow-in h2 {
+        font-size: 14px;
+        line-height: normal;
+    }
+
+    .signin-flow-in h2 br {
+        display: none;
+    }
+
+    .verification-code {
+        gap: 15px;
+    }
+
+    .verification-code-in {
+        height: 40px;
+        width: 40px;
+        font-size: 16px;
+    }
+
+    .agree-checkbox {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .agree-checkbox a br {
+        display: none;
+    }
+
+    #congratulations-popup.custom-popup .modal-body h1 {
+        font-size: 24px;
+    }
+
+    #congratulations-popup.custom-popup .modal-body img {
+        width: 90px;
+        height: 90px;
+    }
+
+    #congratulations-popup.custom-popup .modal-body p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    #congratulations-popup.custom-popup .modal-body p br {
+        display: none;
+    }
+
+    .custom-popup .modal-body .bottom-btn {
+        padding: 0.4rem 2rem;
+        font-size: 15px;
+    }
+
+    #congratulations-popup.custom-popup .modal-body {
+        padding: 1rem;
+    }
+
+    .agree-checkbox input[type="checkbox"] {
+        top: 2px;
+    }
+
+    .custom-popup .modal-dialog {
+        max-width: 95% !important;
+    }
+
+    /* SIGN-IN-UP-FLOW */
+
+    /* GLOBEL-PAGES-CSS */
+
+    .header-logo {
+        width: 140px;
+    }
+
+    .header-user {
+        border: 1px solid var(--bs-white);
+        padding: 0.3rem 0.5rem 0.3rem 0.3rem;
+        gap: 5px;
+    }
+
+    .header-hamburger {
+        margin-right: 10px;
+        margin-left: auto;
+    }
+
+    .header-hamburger button {
+        font-size: 25px;
+    }
+
+    .header-user p {
+        font-size: 14px;
+    }
+
+    .main-wrap {
+        width: 100%;
+        height: auto;
+        padding: 1rem !important;
+    }
+
+    section.side-nav {
+        display: none;
+    }
+
+    section.side-nav.active {
+        display: flex;
+        width: 100%;
+        padding: 1.5rem 1rem;
+    }
+
+    section.right-panel.active {
+        display: none;
+    }
+
+    section.right-panel {
+        width: 100%;
+    }
+
+    .nav-logo {
+        width: 80px;
+    }
+
+    nav.nav-list .nav-item {
+        font-size: 14px;
+    }
+
+    .nav-icon {
+        width: 25px;
+        height: 25px;
+    }
+
+    nav.nav-list .nav-item a {
+        padding: 0.5rem;
+    }
+
+    nav.nav-list .nav-item i {
+        font-size: 13px;
+    }
+
+    .nav-item-dropdown {
+        font-size: 14px;
+    }
+
+    #logout-popup.custom-popup .modal-body img {
+        width: 70px;
+        height: 70px;
+    }
+
+    #logout-popup.custom-popup .modal-body h1 {
+        font-size: 24px;
+    }
+
+    #logout-popup.custom-popup .modal-body p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    /* GLOBEL-PAGES-CSS */
+
+    /* USER-WELCOME */
+
+    .user-welcome-wrap h1 {
+        font-size: 28px;
+        margin: 0px 0 20px 0;
+    }
+
+    .user-welcome-wrap h2 {
+        font-size: 15px;
+        margin: 0px 0 20px 0;
+        line-height: 25px;
+    }
+
+    .user-welcome-wrap h3 {
+        font-size: 20px;
+        margin: 0px 0 20px 0;
+    }
+
+    .user-welcome-in {
+        height: auto;
+        margin-bottom: 20px;
+    }
+
+    .user-welcome-in img {
+        height: 100px;
+    }
+
+    .user-welcome-in h4 {
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    a.user-welcome-btn {
+        margin: 10px 0 0px 0;
+    }
+
+    /* USER-WELCOME */
+
+    /* BUY-EMAILS */
+
+    .dom-authe-wrap h1 {
+        font-size: 27px;
+    }
+
+    .dom-authe-wrap form {
+        width: 90%;
+    }
+
+    .dom-authe-top {
+        width: 84.5%;
+    }
+
+    .create-emails-wrap {
+        gap: 15px 10px;
+        align-items: flex-start;
+    }
+
+    .create-emails-in {
+        width: 84.5%;
+        height: auto;
+        flex-wrap: wrap;
+    }
+
+    .create-emails-in p {
+        font-size: 13px;
+        height: auto;
+        padding: 0px 8px;
+        position: relative;
+        width: 100%;
+        border-left: 0;
+        border-top: 1px solid var(--primary-color);
+    }
+
+    .create-emails-in input[type="text"],
+    .create-emails-in input[type="password"] {
+        padding-right: 10px;
+        height: 40px;
+    }
+
+
+    /* BUY-EMAILS */
+
+    /* TRANSACTION-HISTORY */
+    .right-panel-top form {
+        height: auto;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .right-panel-top form input,
+    .right-panel-top form button {
+        height: 40px !important;
+        width: 100% !important;
+        margin-left: 0;
+    }
+
+    input.right-panel-top-daterange {
+        padding: 0rem 0.5rem 0rem 2.5rem;
+        text-align: left;
+    }
+
+    .right-panel-pagination ul li a {
+        font-size: 14px;
+        font-weight: 500;
+        width: 30px;
+        height: 30px;
+    }
+
+    .transaction-wrap table tr th,
+    .transaction-wrap table tr td {
+        font-size: 14px;
+        padding: 0.5rem 0.8rem;
+    }
+
+    /* TRANSACTION-HISTORY */
+
+    /* SEO-OPTIMIZATION */
+    .seo-optimization-top h1 {
+        font-size: 22px;
+        line-height: normal;
+    }
+
+    .seo-optimization-top p {
+        font-size: 15px;
+    }
+
+    /* COMMAND-CENTER-PAGE */
+
+    .command-center-in {
+        align-items: center;
+        text-align: center;
+        flex-direction: column;
+    }
+
+    .command-center-image {
+        width: 70%;
+    }
+
+    /* COMMAND-CENTER-PAGE */
+
+    /* SEO-OPTIMIZATION */
+
+    /* EMAILS-MANAGEMENT-PAGE */
+
+    .custom-popup .modal-body img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .custom-popup .modal-body h1 {
+        font-size: 24px;
+    }
+
+    .custom-popup .modal-body p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    .custom-popup .modal-body p br {
+        display: none;
+    }
+
+    /* EMAILS-MANAGEMENT-PAGE */
+
+    /* SEO-GROWTH-PAGE */
+    .seo-growth-wrap {
+        justify-content: space-evenly;
+        gap: 8px;
+    }
+
+    .seo-growth-in {
+        width: 100%;
+    }
+
+    .seo-growth-wrap h2 {
+        font-size: 14px;
+    }
+
+    .seo-growth-in-top {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .seo-growth-in-top h3 {
+        font-size: 14px;
+    }
+
+    .seo-growth-in-mid {
+        margin: 20px 0;
+    }
+
+    .frequency-in button {
+        font-size: 14px;
+        padding: 0.4rem 0.5rem;
+    }
+
+    .seo-growth-in-bottom {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .seo-growth-in-bottom h4 {
+        font-size: 14px;
+        text-align: center;
+    }
+
+    /* SEO-GROWTH-PAGE */
+
+    /* PAYMENT-POPUP */
+
+    .payment-modal {
+        width: 100%;
+    }
+
+    .payment-option-code .verification-code {
+        flex-wrap: wrap;
+    }
+
+    .payment-option-code .verification-code input.verification-code-in.inputs {
+        height: 37px;
+        width: 37px;
+    }
+
+    /* PAYMENT-POPUP */
+
+    /* DNS-MAPPING-PAGE */
+
+    .dns-mapping-wrap h1 {
+        font-size: 24px;
+    }
+
+    /* DNS-MAPPING-PAGE */
+
+    /* SEO-GENERATE-REPORT */
+
+    .dom-authe-wrap.generate-report-wrap .generate-report-options {
+        flex-wrap: wrap;
+    }
+
+    .dom-authe-wrap.generate-report-wrap .generate-report-options label {
+        width: 47%;
+        padding: 0.6rem 0rem;
+    }
+
+    .dom-authe-wrap.generate-report-wrap .dom-authe-top.generate-report-in input[type="text"] {
+        width: 100%;
+    }
+
+    .dom-authe-wrap.generate-report-wrap .dom-authe-top span.info-text {
+        width: 120px;
+    }
+
+    /* SEO-GENERATE-REPORT */
+
+    /* SEO-SUBSCRIPTION-PLANS */
+
+    .subscription-time label {
+        font-size: 15px;
+        padding: 0.5rem 2rem;
+    }
+
+    .subscription-in {
+        width: 100%;
+    }
+
+    .subscription-item {
+        width: 100%;
+        padding: 1rem;
+    }
+
+    .subscription-item h3 {
+        font-size: 22px;
+        line-height: 30px;
+    }
+
+    .subscription-item h4 {
+        font-size: 20px;
+    }
+
+    .subscription-item p {
+        font-size: 15px;
+    }
+
+    /* SEO-SUBSCRIPTION-PLANS */
+
+}
